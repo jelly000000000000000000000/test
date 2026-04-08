@@ -1,0 +1,10 @@
+.env
+.env.local
+.idea/
+__pycache__/
+*.pyc
+venv/
+logs/
+repo_watch.lock
+repo_watch_state.json
+dist/
