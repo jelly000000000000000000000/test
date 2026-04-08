@@ -1,6 +1,8 @@
 $ErrorActionPreference = "Stop"
 
 $projectDir = Split-Path -Parent $MyInvocation.MyCommand.Path
+# This resolves the current Windows user's Startup folder automatically.
+# It is unrelated to the GitHub username or repository owner name.
 $startupDir = [Environment]::GetFolderPath("Startup")
 $targetVbs = Join-Path $startupDir "GitHubRepoWatcher_TEESimulatorRS.vbs"
 $runBat = Join-Path $projectDir "run_watcher.bat"

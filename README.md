@@ -45,6 +45,9 @@ Install Windows autostart:
 powershell -ExecutionPolicy Bypass -File .\install_autostart.ps1
 ```
 
+The script uses the current Windows user's Startup folder automatically.
+It does not use your GitHub username, repository name, or GitHub profile path.
+
 Remove Windows autostart:
 
 ```powershell
